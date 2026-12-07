@@ -110,14 +110,14 @@ Tandem XGBoost models flag turbofan engines 50 and 15 cycles before failure, cat
 
 <sub>APPLIED AI · ENERGY & INDUSTRY</sub>
 ### [Tire Industry Report Analyst](https://github.com/livingdw67/michelin-rag)
-A LangGraph agent that answers questions over 1,250 pages of tire-industry annual reports with page citations. It got 40 of 41 hand-checked questions right and refused every off-topic and prompt-injection attempt. A harder 400-question test, crossing company, question type and wording, scored 82% on its 300 held-out questions, 21 points ahead of the best local model after tuning, and showed where the work is: comparisons and false premises.
+A LangGraph agent that answers questions over 1,250 pages of tire-industry annual reports with page citations. It got 40 of 41 hand-checked questions right and refused every off-topic and prompt-injection attempt. A harder 400-question test, crossing company, question type and wording, put the hosted model well ahead of the best local model after tuning and showed where the work is: comparisons and false premises.
 
 `LangGraph` `RAG` `FastAPI` `Streamlit` `Docker`<br>
 [How it was tested](https://github.com/livingdw67/michelin-rag/blob/main/eval/factorial/README.md)
 
 <sub>APPLIED AI</sub>
 ### [Theme Park Event Extraction](https://github.com/livingdw67/theme-park-event-extraction)
-Compares a rule-based tagger, zero-shot GLiNER and a fine-tuned DistilBERT for finding parks, attractions, events and dates in text, scored on 150 hand-labeled sentences from Wikipedia articles none of them were built from. Trained on the rules' labels, DistilBERT ties the rules (F1 0.76; on every seed the paired bootstrap interval for the difference runs from −0.04 to +0.04) because it learns to copy them. Zero-shot GLiNER finds 40% of the names the rules can't, at 0.48 precision.
+Compares a rule-based tagger, zero-shot GLiNER and a fine-tuned DistilBERT for finding parks, attractions, events and dates in text, scored on 150 hand-labeled sentences from Wikipedia articles none of them were built from. Trained on the rules' labels, DistilBERT ties the rules (on every seed, the paired bootstrap interval for the difference in F1 runs from −0.04 to +0.04) because it learns to copy them. Zero-shot GLiNER finds names the rules can't, but with many false positives.
 
 `Hugging Face Transformers` `DistilBERT` `GLiNER` `PyTorch` `Bootstrap intervals`
 
@@ -136,7 +136,7 @@ When a KPI drops, it works out why by crawling the dbt Semantic Layer in 8 to 11
 
 <sub>FINANCE</sub>
 ### [Loan Default Prediction](https://github.com/livingdw67/loan-default-prediction)
-An ECOA-compliant model with an F2-tuned threshold that catches about 80% of defaults on a true holdout (AUC 0.76) while flagging 42% of accounts for review. Along the way it caught training-data leakage that had inflated the first estimate. It was rebuilt on Databricks, where one Optuna-tuned LightGBM matches the three-model ensemble (AUC 0.771 vs 0.762).
+An ECOA-compliant model with an F2-tuned threshold, chosen on training data and checked on a true holdout. Along the way it caught training-data leakage that had inflated the first estimate. It was rebuilt on Databricks, where one Optuna-tuned LightGBM matches the three-model ensemble and a paired bootstrap gates champion changes.
 
 `Azure ML AutoML` `Databricks` `Optuna` `SHAP` `Threshold optimization`
 
