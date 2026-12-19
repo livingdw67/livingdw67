@@ -110,7 +110,7 @@ Tandem XGBoost models flag turbofan engines 50 and 15 cycles before failure, cat
 
 <sub>APPLIED AI · ENERGY & INDUSTRY</sub>
 ### [Tire Industry Report Analyst](https://github.com/livingdw67/michelin-rag)
-A LangGraph agent that answers questions over 1,250 pages of tire-industry annual reports with page citations. It got 40 of 41 hand-checked questions right and refused every off-topic and prompt-injection attempt. A harder 400-question test, crossing company, question type and wording, put the hosted model well ahead of the best local model after tuning and showed where the work is: comparisons and false premises.
+A LangGraph agent that answers questions over 1,250 pages of tire-industry annual reports with page citations. It got 40 of 41 hand-checked questions right and refused every off-topic and prompt-injection attempt. A harder 400-question test, crossing company, question type and wording, scored 93% on its 300 held-out questions (94% when a judge from another model family graded them again), well ahead of the best local model after tuning. Comparisons and false premises are still the hardest, and one of its 18 injection attempts got an answer, a request to ignore the reports that the guardrails now block.
 
 `LangGraph` `RAG` `FastAPI` `Streamlit` `Docker`<br>
 [How it was tested](https://github.com/livingdw67/michelin-rag/blob/main/eval/factorial/README.md)
